@@ -1,0 +1,55 @@
+error id: file:///D:/work/java_practice/comparator_vs_comparable.java:java/util/List#add().
+file:///D:/work/java_practice/comparator_vs_comparable.java
+empty definition using pc, found symbol in pc: java/util/List#add().
+empty definition using semanticdb
+empty definition using fallback
+non-local guesses:
+
+offset: 425
+uri: file:///D:/work/java_practice/comparator_vs_comparable.java
+text:
+```scala
+// #95 COMPARATOR VS COMPARABLE
+
+// comparator = sort using your own logic
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Comparator;
+
+public class comparator_vs_comparable {
+    public static void main(String[] args)
+    {
+        List<Integer> nums = new ArrayList<>();
+        nums.add(4);
+        nums.add(3);
+        nums.a@@dd(12);
+        nums.add(9);
+
+        Collections.sort(nums);
+
+        System.out.println(nums);
+
+        Comparator com = new Comparator<Integer>() 
+        {
+            public int compare(int i, int j)
+            {
+                if(i%10 > j%10)
+                    return 1; // swap i and j positions
+                else
+                    return -1; // do not swap
+            }
+        };
+
+        
+    }
+}
+
+```
+
+
+#### Short summary: 
+
+empty definition using pc, found symbol in pc: java/util/List#add().
